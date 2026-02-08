@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Propose Day Srishti 💖</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap');
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(to bottom, #ff758c, #ff7eb3);
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 20px;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3.2em;
+    margin-bottom: 10px;
+}
+
+.message {
+    font-size: 1.1em;
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+.heart {
+    font-size: 70px;
+    animation: heartbeat 1.2s infinite;
+}
+
+button {
+    margin-top: 25px;
+    padding: 12px 30px;
+    font-size: 1em;
+    border: none;
+    border-radius: 30px;
+    background: white;
+    color: #ff4d6d;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.signature {
+    margin-top: 25px;
+    font-style: italic;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.25); }
+}
+
+/* Falling hearts */
+.heart-fall {
+    position: absolute;
+    top: -10%;
+    color: rgba(255,255,255,0.8);
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(120vh);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="heart">❤️</div>
+
+    <h1>Happy Propose Day Srishti</h1>
+
+    <p class="message">
+        Srishti, every time I think about you, my heart smiles.  
+        You are not just someone I love… you are someone I choose,  
+        today, tomorrow, and forever.  
+        <br><br>
+        Will you hold my hand and walk with me through every chapter of life? 💍
+    </p>
+
+    <button onclick="showLove()">Click for a Surprise 💖</button>
+
+    <div class="signature">
+        Forever yours,<br>
+        Vishu ❤️
+    </div>
+</div>
+
+<script>
+function showLove() {
+    alert("I Love You Srishti 💖\nWill you be mine forever?");
+}
+
+// create falling hearts
+for (let i = 0; i < 25; i++) {
+    let heart = document.createElement("div");
+    heart.className = "heart-fall";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (3 + Math.random() * 5) + "s";
+    heart.style.fontSize = (20 + Math.random() * 30) + "px";
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
